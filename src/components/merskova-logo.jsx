@@ -31,25 +31,27 @@ export function MerskovaLogo({
   variant = "compact",
   className = "",
 }) {
-  if (variant === "full") {
-    return (
-      <div className={`flex items-center gap-4 ${className}`}>
-        <MerskovaMark className="h-16 w-16 shrink-0 sm:h-20 sm:w-20" />
+  
+if (variant === "full") {
+  return (
+    <div className={`flex items-center gap-4 ${className}`}>
+      <MerskovaMark className="h-16 w-16 shrink-0 sm:h-20 sm:w-20" />
 
-        <div className="border-l border-brand-navy/30 pl-4">
-          <div className="text-2xl font-extrabold tracking-tight text-brand-navy sm:text-3xl">
-            MERSKOVA
-          </div>
-          <div className="mt-1 text-[10px] font-semibold tracking-[0.35em] text-brand-slate sm:text-xs">
-            DIGITAL ECOSYSTEM
-          </div>
-          <div className="mt-2 text-xs text-brand-slate sm:text-sm">
-            Independent Products. One Unified Ecosystem.
-          </div>
+      <div className="border-l border-border pl-4">
+        <div className="text-2xl font-extrabold tracking-tight text-foreground sm:text-3xl">
+          MERSKOVA
+        </div>
+        <div className="mt-1 text-[10px] font-semibold tracking-[0.35em] text-muted-foreground sm:text-xs">
+          DIGITAL ECOSYSTEM
+        </div>
+        <div className="mt-2 text-xs text-muted-foreground sm:text-sm">
+          Independent Products. One Unified Ecosystem.
         </div>
       </div>
-    );
-  }
+    </div>
+  );
+}
+
 
   return (
     <div className={`inline-flex items-center gap-2.5 ${className}`}>
