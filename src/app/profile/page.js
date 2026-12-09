@@ -475,7 +475,7 @@ export default function ProfilePage() {
 
           <div className="flex shrink-0 flex-wrap gap-3">
             <a
-              href="/Manish Kumar Product Designer Resume.pdf"
+              href="/Manish Kumar PDA Resume.pdf"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 rounded-lg border border-border px-4 py-3 text-sm font-medium hover:bg-accent"
