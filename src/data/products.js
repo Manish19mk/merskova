@@ -241,6 +241,62 @@ export const products = [
   featured: true
   },
 
+  // Carevia Healthcare CRM - Business
+  {
+  id: "carevia",
+  name: "Carevia",
+  slug: "carevia",
+  category: "Business",
+
+  summary:
+    "A healthcare CRM application for managing patient relationships, leads, appointments, communications, and healthcare operations through a unified workspace.",
+
+  description:
+    "Carevia is a healthcare CRM application designed to help healthcare teams manage patient relationships and coordinate operational workflows. The platform brings together patient and lead management, appointments, facility and department management, communications, follow-ups, campaigns, patient feedback, reports and analytics, and administrative controls in one centralized workspace.",
+
+  projectType: "Self-initiated",
+  status: "Live demo",
+
+  image: "/images/products/carevia.png",
+  thumbnail: "/images/products/carevia.png",
+
+  industries: ["Healthcare & Life Sciences"],
+
+  businessUnits: [
+    "Patient Experience",
+    "Healthcare Operations",
+    "Patient Relationship Management",
+    "Patient Acquisition",
+    "CRM Administration"
+  ],
+
+  features: [
+    "Patient management",
+    "Lead management",
+    "Appointment management",
+    "Facility and department management",
+    "Patient communications",
+    "Follow-up management",
+    "Campaign management",
+    "Patient feedback management",
+    "Reports and analytics",
+    "Activity and audit logs",
+    "User management",
+    "Roles and permissions",
+    "Application settings"
+  ],
+
+  caseStudyIds: ["carevia-case-study"],
+
+  links: {
+    prototype: "",
+    liveDemo: "https://carevia-healthcare-crm.lovable.app"
+  },
+
+  featured: true,
+  },
+
+
   {
     id: "commerce-platform",
     name: "Commerce Platform",
@@ -340,61 +396,6 @@ export const products = [
     links: { prototype: "", liveDemo: "" },
     featured: false,
   },
-
- 
-{
-  id: "carevia",
-  name: "Carevia",
-  slug: "carevia",
-  category: "Business",
-
-  summary:
-    "A healthcare CRM application for managing patient relationships, leads, appointments, communications, and healthcare operations through a unified workspace.",
-
-  description:
-    "Carevia is a healthcare CRM application designed to help healthcare teams manage patient relationships and coordinate operational workflows. The platform brings together patient and lead management, appointments, facility and department management, communications, follow-ups, campaigns, patient feedback, reports and analytics, and administrative controls in one centralized workspace.",
-
-  projectType: "Self-initiated",
-  status: "Live demo",
-
-  image: "/images/products/carevia.png",
-  thumbnail: "/images/products/carevia.png",
-
-  industries: ["Healthcare & Life Sciences"],
-
-  businessUnits: [
-    "Patient Experience",
-    "Healthcare Operations",
-    "Patient Relationship Management",
-    "Patient Acquisition",
-    "CRM Administration"
-  ],
-
-  features: [
-    "Patient management",
-    "Lead management",
-    "Appointment management",
-    "Facility and department management",
-    "Patient communications",
-    "Follow-up management",
-    "Campaign management",
-    "Patient feedback management",
-    "Reports and analytics",
-    "Activity and audit logs",
-    "User management",
-    "Roles and permissions",
-    "Application settings"
-  ],
-
-  caseStudyIds: [],
-
-  links: {
-    prototype: "",
-    liveDemo: "https://carevia-healthcare-crm.lovable.app"
-  },
-
-  featured: true,
-},
 
 
   // ANALYTICS

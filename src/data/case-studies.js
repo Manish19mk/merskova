@@ -946,6 +946,340 @@ export const caseStudies = [
   featured: true,
 },
 
+// CAREVIA - BUSINESS
+{
+    id: "carevia-case-study",
+    title: "Carevia",
+    slug: "carevia",
+    category: "Business",
+    projectType: "Self-initiated",
+    coverImage: "/images/case-studies/carevia-cover.webp",
+    summary:
+      "Designing and developing a unified healthcare CRM experience to manage patient relationships, coordinate healthcare workflows and streamline patient engagement.",
+
+    productId: "carevia",
+    industryIds: ["healthcare-life-sciences"],
+
+    sections: [
+      // 01 - PROJECT OVERVIEW
+      {
+        id: "project-overview",
+        number: "01",
+        title: "Project Overview",
+        description:
+          "Carevia is a self-initiated healthcare CRM application designed to bring patient relationship management and healthcare operations into one unified workspace.",
+        blocks: [
+          {
+            type: "text",
+            heading: "Project at a glance",
+            content:
+              "Carevia explores how a centralized healthcare CRM platform can support patient management, lead tracking, appointment coordination and patient engagement. The application brings together essential healthcare workflows through a structured workspace, helping healthcare teams manage patient relationships and access operational information from a unified interface.",
+          },
+          {
+            type: "list",
+            heading: "Project details",
+            items: [
+              "Role: End-to-end — product concept, UX/UI design and frontend development",
+              "Audience: Healthcare administrators and healthcare operations teams",
+              "Tools: Figma, Lovable AI, VS Code and AI-assisted development tools",
+              "Technology: React, TypeScript, Tailwind CSS and shadcn/ui",
+              "Timeline: Self-initiated project; no fixed timeline",
+              "Project type: Independent portfolio project",
+            ],
+          },
+        ],
+      },
+
+      // 02 - PROJECT BACKGROUND
+      {
+        id: "project-background",
+        number: "02",
+        title: "Project Background",
+        description:
+          "Exploring how a centralized CRM experience can support patient relationships and interconnected healthcare operations.",
+        blocks: [
+          {
+            type: "text",
+            heading: "The concept",
+            content:
+              "Healthcare organizations manage multiple activities involving patient information, enquiries, appointments, communications and follow-ups. Carevia was conceived as a healthcare-specific CRM application that brings these activities together within a unified digital workspace. The concept focuses on connecting patient-facing interactions with the operational workflows required to manage them.",
+          },
+          {
+            type: "text",
+            heading: "The opportunity",
+            content:
+              "The opportunity was to move beyond a generic customer relationship management experience and create a platform shaped around healthcare workflows. By organizing patient information, engagement activities, appointments and administrative capabilities into dedicated modules, Carevia aims to provide a more contextual and structured experience for healthcare teams.",
+          },
+        ],
+      },
+
+      // 03 - PROBLEM & OPPORTUNITY
+      {
+        id: "problem-opportunity",
+        number: "03",
+        title: "Problem & Opportunity",
+        description:
+          "Identifying the experience challenges involved in managing patient relationships and coordinating healthcare workflows.",
+        blocks: [
+          {
+            type: "list",
+            heading: "Design considerations",
+            items: [
+              "Provide a centralized view of patient information and relationships.",
+              "Organize new patient enquiries and lead management workflows.",
+              "Make appointment information easier to access and manage.",
+              "Connect patient communications and follow-up activities.",
+              "Support visibility into patient acquisition and engagement.",
+              "Provide healthcare administrators with relevant operational insights.",
+              "Organize administrative access through user management and role-based permissions.",
+            ],
+          },
+          {
+            type: "text",
+            heading: "Design opportunity",
+            content:
+              "Create a healthcare-focused CRM experience that connects patient management, engagement and administration through a consistent application structure. The interface should make essential workflows accessible while presenting operational information in a clear and organized manner.",
+          },
+        ],
+      },
+
+      // 04 - PROJECT GOALS
+      {
+        id: "project-goals",
+        number: "04",
+        title: "Project Goals",
+        description:
+          "Establishing the product and experience objectives that guide the Carevia platform.",
+        blocks: [
+          {
+            type: "list",
+            heading: "Primary goals",
+            items: [
+              "Create a centralized healthcare CRM application.",
+              "Organize patient records and lead management workflows.",
+              "Provide structured appointment management capabilities.",
+              "Connect communications, follow-ups and patient engagement activities.",
+              "Present patient acquisition and operational insights through dashboards.",
+              "Support administrative workflows through user management and permissions.",
+              "Establish a consistent and scalable enterprise application experience.",
+            ],
+          },
+        ],
+      },
+
+      // 05 - TARGET AUDIENCE
+      {
+        id: "target-audience",
+        number: "05",
+        title: "Target Audience",
+        description:
+          "Designing for healthcare professionals responsible for patient relationships, engagement and operational coordination.",
+        blocks: [
+          {
+            type: "list",
+            heading: "Intended audience",
+            items: [
+              "Healthcare administrators overseeing day-to-day operations.",
+              "Patient relationship teams managing patient information and interactions.",
+              "Front-office teams coordinating patient enquiries and appointments.",
+              "Patient engagement teams handling communications and follow-ups.",
+              "Marketing teams monitoring campaigns and patient acquisition.",
+              "CRM administrators managing users, roles and application settings.",
+            ],
+          },
+          {
+            type: "text",
+            heading: "Experience priority",
+            content:
+              "The experience prioritizes accessible patient information, structured workflows and clear operational visibility. These audience profiles represent the intended users of the product concept rather than findings from formal user research.",
+          },
+        ],
+      },
+
+      // 06 - BRAND DIRECTION & CONCEPT
+      {
+        id: "brand-direction",
+        number: "06",
+        title: "Brand Direction & Concept",
+        description:
+          "Establishing a trustworthy, modern and approachable visual direction for a healthcare CRM platform.",
+        blocks: [
+          {
+            type: "text",
+            heading: "Creative direction",
+            content:
+              "Carevia is positioned as a modern healthcare CRM application with a clean, professional and approachable visual identity. The interface uses a light-themed enterprise workspace, structured navigation and clear content hierarchy to make healthcare operations easier to explore. Blue accents and consistent interface components support a visual language associated with clarity, trust and accessibility.",
+          },
+          {
+            type: "list",
+            heading: "Experience principles",
+            items: [
+              "Clean and professional healthcare application design.",
+              "Clear visual hierarchy across dashboard and management screens.",
+              "Consistent navigation and reusable interface components.",
+              "Readable data presentation and meaningful status indicators.",
+              "Accessible and recognizable interaction patterns.",
+              "A balance between information density and usability.",
+            ],
+          },
+        ],
+      },
+
+      // 07 - INFORMATION ARCHITECTURE
+      {
+        id: "information-architecture",
+        number: "07",
+        title: "Information Architecture",
+        description:
+          "Organizing healthcare CRM capabilities into dedicated modules within a unified application structure.",
+        blocks: [
+          {
+            type: "list",
+            heading: "Platform structure",
+            items: [
+              "Workspace — Overview, Patients, Leads, Appointments, Facilities & Departments.",
+              "Engagement — Communications, Follow-ups, Campaigns and Feedback.",
+              "Insights — Reports & Analytics and Activity & Audit Logs.",
+              "Administration — User Management, Roles & Permissions and Settings.",
+            ],
+          },
+          {
+            type: "text",
+            heading: "Navigation approach",
+            content:
+              "Carevia follows a grouped sidebar navigation structure that organizes related capabilities into recognizable sections. Workspace functions are separated from engagement activities, analytical views and administrative controls. A shared application header provides access to search, notifications, help and profile-related actions, maintaining consistency throughout the experience.",
+          },
+        ],
+      },
+
+      // 08 - UX & VISUAL DESIGN
+      {
+        id: "ux-visual-design",
+        number: "08",
+        title: "UX & Visual Design",
+        description:
+          "Translating healthcare workflows into a structured CRM interface with clear dashboards and accessible management experiences.",
+        blocks: [
+          {
+            type: "list",
+            heading: "Design priorities",
+            items: [
+              "Use KPI cards to communicate important patient and operational indicators.",
+              "Present patient acquisition and conversion trends through data visualizations.",
+              "Organize patient, lead and appointment information into structured views.",
+              "Provide consistent navigation across healthcare CRM modules.",
+              "Use clear status indicators and supporting information for operational visibility.",
+              "Maintain consistent typography, spacing, cards and interaction patterns.",
+              "Keep administrative and engagement workflows easy to discover.",
+            ],
+          },
+          {
+            type: "text",
+            heading: "Design approach",
+            content:
+              "The interface follows a structured information hierarchy. The overview dashboard provides a consolidated view of patient metrics, appointments, pending follow-ups and patient satisfaction. Dedicated modules organize detailed operational activities, while engagement and insights sections provide access to patient interactions and analytical information. Consistent layouts and reusable interface patterns create continuity across the application.",
+          },
+        ],
+      },
+
+      // 09 - DEVELOPMENT & IMPLEMENTATION
+      {
+        id: "development",
+        number: "09",
+        title: "Development & Implementation",
+        description:
+          "Transforming the healthcare CRM concept into a working web application through an AI-assisted frontend development workflow.",
+        blocks: [
+          {
+            type: "text",
+            heading: "Implementation approach",
+            content:
+              "Carevia was developed using an AI-assisted workflow with Lovable. The implementation uses React and TypeScript, supported by Tailwind CSS and shadcn/ui for interface development and reusable components. The development process focused on translating the product structure and design direction into a functional multi-module healthcare CRM application.",
+          },
+          {
+            type: "list",
+            heading: "Implementation focus",
+            items: [
+              "Shared application shell with sidebar navigation and header.",
+              "Reusable dashboard cards and interface components.",
+              "Patient, lead and appointment management screens.",
+              "Patient engagement and follow-up modules.",
+              "Reports, analytics and activity monitoring views.",
+              "Administrative screens for user and permission management.",
+              "Consistent styling through Tailwind CSS and shadcn/ui.",
+              "AI-assisted development and iterative interface refinement.",
+            ],
+          },
+        ],
+      },
+
+      // 10 - RESPONSIVE EXPERIENCE
+      {
+        id: "responsive-experience",
+        number: "10",
+        title: "Responsive Experience",
+        description:
+          "Considering how healthcare CRM workflows and information layouts adapt across different screen sizes.",
+        blocks: [
+          {
+            type: "list",
+            heading: "Responsive considerations",
+            items: [
+              "Adapt the application navigation for smaller screen dimensions.",
+              "Reorganize dashboard cards according to available screen space.",
+              "Maintain readable patient information and operational data.",
+              "Preserve clear typography and comfortable spacing.",
+              "Keep primary actions and navigation accessible on smaller devices.",
+              "Ensure data tables and detailed management views remain practical to explore.",
+            ],
+          },
+          {
+            type: "text",
+            heading: "Experience consistency",
+            content:
+              "The responsive design approach considers the requirements of an information-rich healthcare CRM workspace. The goal is to preserve the application's visual hierarchy and essential workflows while adapting layouts to different viewports. Responsive behavior should be validated across the implemented device sizes before claiming complete responsive coverage.",
+          },
+        ],
+      },
+
+      // 11 - OUTCOME & KEY LEARNINGS
+      {
+        id: "outcome-learnings",
+        number: "11",
+        title: "Outcome & Key Learnings",
+        description:
+          "Bringing the healthcare CRM product concept, user experience and working application together.",
+        blocks: [
+          {
+            type: "text",
+            heading: "Project outcome",
+            content:
+              "Carevia resulted in a working healthcare CRM application that brings patient management, lead tracking, appointments, facilities and departments, patient engagement, analytics and administration into one unified workspace. The project demonstrates an end-to-end approach to translating a healthcare product concept into a structured digital application through product thinking, interface design and AI-assisted frontend development.",
+          },
+          {
+            type: "list",
+            heading: "Key learnings",
+            items: [
+              "Understanding how healthcare CRM workflows connect across different operational functions.",
+              "Organizing multiple application modules through a scalable information architecture.",
+              "Designing dashboard experiences that balance key metrics and supporting information.",
+              "Creating consistent interface patterns across management and engagement workflows.",
+              "Balancing information density with clarity in enterprise applications.",
+              "Using AI-assisted development tools to accelerate frontend implementation.",
+              "Connecting product design decisions with working application development.",
+            ],
+          },
+        ],
+      },
+    ],
+
+    preview: {
+      type: "external",
+      url: "https://carevia-healthcare-crm.lovable.app",
+    },
+
+    featured: false,
+},
 
 
 ];
