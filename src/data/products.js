@@ -80,7 +80,7 @@ export const products = [
     liveDemo: "https://manish19mk.github.io/aurel-studio/"
   },
 
-  featured: false
+  featured: true
   },
 
   // Brew Lab - WEB

@@ -1,6 +1,7 @@
 
 import Link from "next/link";
 import Image from "next/image";
+import { products } from "@/data/products";
 import {
   ArrowRight,
   ArrowUpRight,
@@ -78,6 +79,13 @@ const discoveryItems = [
 
 
 export default function Home() {
+const featuredProducts = [
+  "carevia",
+  "supply-chain-intelligence",
+  "aurel-studio",
+]
+  .map((id) => products.find((product) => product.id === id))
+  .filter((product) => product && product.featured);
   return (
     <>
       
@@ -277,60 +285,96 @@ export default function Home() {
       </section>
 
 
-      {/* Featured Application */}
-      <section className="border-y border-border bg-card/50">
-        <div className="mx-auto grid max-w-[1440px] gap-10 px-4 py-16 sm:px-6 sm:py-24 lg:grid-cols-2 lg:items-center lg:px-10">
-          <div>
-            <p
-              className="text-sm font-medium tracking-wide"
-              style={{ color: "#08B978" }}
-            >
-              FEATURED APPLICATION
-            </p>
+     
 
-            <h2 className="mt-3 text-3xl font-semibold tracking-tight sm:text-4xl">
-              Supply Chain Intelligence
-            </h2>
+{/* Featured Applications */}
+{featuredProducts.length > 0 && (
+  <section className="border-y border-border bg-card/50">
+    <div className="mx-auto max-w-[1440px] px-4 py-16 sm:px-6 sm:py-24 lg:px-10">
 
-            <p className="mt-5 max-w-xl text-sm leading-7 text-muted-foreground sm:text-base">
-              A unified analytics experience for supply chain
-              visibility, inventory intelligence, demand
-              forecasting and operational exception investigation.
-            </p>
+      {/* Section Header */}
+      <div className="mb-10 flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
+        <div>
+          <p
+            className="text-sm font-medium tracking-wide"
+            style={{ color: "#1261e8" }}
+          >
+            FEATURED APPLICATIONS
+          </p>
 
-            <div className="mt-6 flex flex-wrap gap-2">
-              {["Analytics", "Supply Chain", "Manufacturing", "Retail"].map(
-                (tag) => (
-                  <span
-                    key={tag}
-                    className="rounded-full border border-border bg-background px-3 py-1.5 text-xs text-muted-foreground"
-                  >
-                    {tag}
-                  </span>
-                )
-              )}
+          <h2 className="mt-3 text-3xl font-semibold tracking-tight sm:text-4xl">
+            Explore selected experiences.
+          </h2>
+
+          <p className="mt-4 max-w-2xl text-sm leading-7 text-muted-foreground sm:text-base">
+            Discover selected products across different industries,
+            business domains and digital experiences.
+          </p>
+        </div>
+
+        <Link
+          href="/products"
+          className="inline-flex items-center gap-2 text-sm font-medium transition-colors hover:text-primary"
+        >
+          View all applications
+          <ArrowUpRight className="size-4" />
+        </Link>
+      </div>
+
+      {/* Featured Product Cards */}
+      <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+        {featuredProducts.map((product) => (
+          <article
+            key={product.id}
+            className="group flex flex-col overflow-hidden rounded-2xl border border-border bg-background transition-all duration-300 hover:-translate-y-1 hover:shadow-lg"
+          >
+            <div className="overflow-hidden border-b border-border bg-card p-4">
+              <img
+                src={product.image}
+                alt={`${product.name} application preview`}
+                className="aspect-[16/10] w-full rounded-xl object-contain transition-transform duration-300 group-hover:scale-[1.02]"
+              />
             </div>
 
-            <Link
-              href="/products/supply-chain-intelligence"
-              className="mt-8 inline-flex min-h-12 items-center gap-2 rounded-full px-6 py-3 text-sm font-medium text-white transition-opacity hover:opacity-90"
-              style={{ backgroundColor: "#08B978" }}
-            >
-              Explore Application
-              <ArrowUpRight className="size-4" />
-            </Link>
-          </div>
+            <div className="flex flex-1 flex-col p-6">
+              <div className="flex flex-wrap gap-2">
+                <span className="rounded-full border border-border px-3 py-1 text-xs text-muted-foreground">
+                  {product.category}
+                </span>
 
-          <div className="overflow-hidden rounded-3xl border border-border bg-card p-4 sm:p-5">
-  <img
-    src="/images/products/supply-chain-intelligence.png"
-    alt="Supply Chain Intelligence dashboard preview"
-    className="h-auto w-full rounded-xl object-contain"
-  />
-</div>
-          
-        </div>
-      </section>
+                {product.industries?.slice(0, 1).map((industry) => (
+                  <span
+                    key={industry}
+                    className="rounded-full border border-border px-3 py-1 text-xs text-muted-foreground"
+                  >
+                    {industry}
+                  </span>
+                ))}
+              </div>
+
+              <h3 className="mt-5 text-xl font-semibold tracking-tight">
+                {product.name}
+              </h3>
+
+              <p className="mt-3 flex-1 text-sm leading-7 text-muted-foreground">
+                {product.summary}
+              </p>
+
+              <Link
+                href={`/products/${product.slug}`}
+                className="mt-6 inline-flex min-h-11 items-center gap-2 self-start text-sm font-medium transition-colors hover:text-primary"
+              >
+                Explore Application
+                <ArrowUpRight className="size-4" />
+              </Link>
+            </div>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+)}
+
 
       
       {/* Behind the Work */}

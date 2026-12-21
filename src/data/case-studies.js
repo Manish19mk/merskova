@@ -1278,7 +1278,7 @@ export const caseStudies = [
       url: "https://carevia-healthcare-crm.lovable.app",
     },
 
-    featured: false,
+    featured: true,
 },
 
 
