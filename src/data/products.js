@@ -244,7 +244,7 @@ export const products = [
   // Carevia Healthcare CRM - Business
   {
   id: "carevia",
-  name: "Carevia",
+  name: "Carevia Healthcare CRM",
   slug: "carevia",
   category: "Business",
 

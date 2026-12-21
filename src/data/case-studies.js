@@ -949,7 +949,7 @@ export const caseStudies = [
 // CAREVIA - BUSINESS
 {
     id: "carevia-case-study",
-    title: "Carevia",
+    title: "Carevia Healthcare CRM",
     slug: "carevia",
     category: "Business",
     projectType: "Self-initiated",
